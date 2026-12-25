@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_ExportFail>Export failed: {0}</ASGS_ExportFail>
+  <ASGS_ExportSettingsButton>Export Settings</ASGS_ExportSettingsButton>
+  <ASGS_ExportSuccess>Exported to: {0}</ASGS_ExportSuccess>
+  <ASGS_ImportFail>Import failed: {0}</ASGS_ImportFail>
+  <ASGS_ImportSettingsButton>Import Settings</ASGS_ImportSettingsButton>
+  <ASGS_ImportSuccess>Imported: {0}</ASGS_ImportSuccess>
+  <ASGS_NoExportsFound>No exported files found. Export once to create a file.</ASGS_NoExportsFound>
+  <ASGS_Text_CannotEdit>This settings format cannot be edited.</ASGS_Text_CannotEdit>
+  <ASGS_Text_EmptyImport>The preset is empty or uses an unsupported settings format.</ASGS_Text_EmptyImport>
+  <ASGS_Text_ExistingFormat>Existing filters use an unsupported format; import was cancelled to preserve them.</ASGS_Text_ExistingFormat>
+  <ASGS_Text_ExportBusy>Cannot export while another save/load is active.</ASGS_Text_ExportBusy>
+  <ASGS_Text_ExportError>Export failed:\n{0}</ASGS_Text_ExportError>
+  <ASGS_Text_ExportFileName>Enter export filename</ASGS_Text_ExportFileName>
+  <ASGS_Text_FileMissing>File not found:\n{0}</ASGS_Text_FileMissing>
+  <ASGS_Text_FileName>Enter file name</ASGS_Text_FileName>
+  <ASGS_Text_FilterSupport>Filter support is unavailable; existing settings were not changed.</ASGS_Text_FilterSupport>
+  <ASGS_Text_ImportBusy>Cannot import while another save/load is active.</ASGS_Text_ImportBusy>
+  <ASGS_Text_ImportedFrom>Imported from:\n{0}</ASGS_Text_ImportedFrom>
+  <ASGS_Text_ImportError>Import failed:\n{0}</ASGS_Text_ImportError>
+  <ASGS_Text_InvalidPreset>The preset contains unsupported or invalid setting values. Existing settings were not changed.</ASGS_Text_InvalidPreset>
+  <ASGS_Text_MoreFiles>... ({0} more)</ASGS_Text_MoreFiles>
+  <ASGS_Text_NoExport>No settings to export.</ASGS_Text_NoExport>
+  <ASGS_Text_SavedTo>Saved to: {0}</ASGS_Text_SavedTo>
+</LanguageData>

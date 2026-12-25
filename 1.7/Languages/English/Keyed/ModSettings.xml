@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_Text_AddBuildings>Add buildings</ASGS_Text_AddBuildings>
+  <ASGS_Text_AdditionalBuildings>Additional buildings</ASGS_Text_AdditionalBuildings>
+  <ASGS_Text_DeleteAll>Delete all</ASGS_Text_DeleteAll>
+  <ASGS_Text_DeleteManualConfirm>Delete all manual non-Adaptive building entries? This removes them from ASGS and clears their ASGS overrides.</ASGS_Text_DeleteManualConfirm>
+  <ASGS_Text_ManualCount>{0} manually included · ASF buildings are detected automatically</ASGS_Text_ManualCount>
+  <ASGS_Text_Modern>Use modern UI</ASGS_Text_Modern>
+  <ASGS_Text_ModernDetail>Off: RimWorld-style windows</ASGS_Text_ModernDetail>
+  <ASGS_Text_ModernTip>Changes the appearance of all ASGS windows. Your storage settings and filters stay the same.</ASGS_Text_ModernTip>
+  <ASGS_Text_ModSettings>Mod settings</ASGS_Text_ModSettings>
+  <ASGS_Text_NoAdditionalBuildings>No additional buildings</ASGS_Text_NoAdditionalBuildings>
+  <ASGS_Text_Remove>Remove</ASGS_Text_Remove>
+  <ASGS_Text_ResetOptions>Reset options</ASGS_Text_ResetOptions>
+  <ASGS_Text_ResetOptionsConfirm>Reset ASGS Mod Settings to their defaults? This restores appearance, runtime and logging options. Manual entries will stay untouched.</ASGS_Text_ResetOptionsConfirm>
+  <ASGS_Text_UpdatePlaced>Update placed storages</ASGS_Text_UpdatePlaced>
+  <ASGS_Text_UpdatePlacedDetail>Apply supported changes during play</ASGS_Text_UpdatePlacedDetail>
+  <ASGS_Text_UpdatePlacedTip>New storages always use your saved ASGS settings. This option controls the extra live update for placed storages. Some filters may still update on their own because RimWorld or ASF can read shared storage data.</ASGS_Text_UpdatePlacedTip>
+  <ASGS_Text_UpdatePriorities>Update placed priorities</ASGS_Text_UpdatePriorities>
+  <ASGS_Text_UpdatePrioritiesDetail>Keep manual priorities when disabled</ASGS_Text_UpdatePrioritiesDetail>
+  <ASGS_Text_UpdatePrioritiesTip>Priority normally affects new storages only. Enable this if ASGS should also change already-built storages.</ASGS_Text_UpdatePrioritiesTip>
+  <ASGS_Text_Verbose>Verbose logging</ASGS_Text_Verbose>
+  <ASGS_Text_VerboseDetail>Extra messages for troubleshooting</ASGS_Text_VerboseDetail>
+  <ASGS_Text_VerboseTip>Logs operation reasons, setting outcomes and compatibility details. Works without Developer Mode. Warnings and errors always appear.</ASGS_Text_VerboseTip>
+</LanguageData>

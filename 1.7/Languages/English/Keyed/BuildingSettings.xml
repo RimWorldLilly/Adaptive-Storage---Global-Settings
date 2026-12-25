@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_BuildingSettings>Building Settings</ASGS_BuildingSettings>
+  <ASGS_DesignationCategory>Category:</ASGS_DesignationCategory>
+  <ASGS_DoubleOriginalsConfirm>You are about to double the original stack size for ALL compatible buildings. This will overwrite any custom stack sizes you have set. Are you sure?</ASGS_DoubleOriginalsConfirm>
+  <ASGS_GlobalSettings>Global Settings</ASGS_GlobalSettings>
+  <ASGS_GlobalSettingsConfirm>This will overwrite the stack size and/or item filter and/or category for ALL compatible storage buildings. Are you sure you want to continue?</ASGS_GlobalSettingsConfirm>
+  <ASGS_HeaderStacksPerCell>Stacks per cell:</ASGS_HeaderStacksPerCell>
+  <ASGS_IgnoreBeauty>Ignore Stored Things' Beauty</ASGS_IgnoreBeauty>
+  <ASGS_IsHopper>Is Hopper</ASGS_IsHopper>
+  <ASGS_MultiplierButton>x2</ASGS_MultiplierButton>
+  <ASGS_MultiplierButtonTooltip>If the text box is empty, this will double the original stack size for EVERY building. If the text box has a value, it will double that value.</ASGS_MultiplierButtonTooltip>
+  <ASGS_Paintable>Paintable</ASGS_Paintable>
+  <ASGS_PathCost>Path cost:</ASGS_PathCost>
+  <ASGS_PathCostTooltip>Original path cost: {0}</ASGS_PathCostTooltip>
+  <ASGS_Power>Power</ASGS_Power>
+  <ASGS_PowerConsumption>Power Consumption:</ASGS_PowerConsumption>
+  <ASGS_PowerOriginal>Original: {0} W</ASGS_PowerOriginal>
+  <ASGS_PreventDeterioration>Prevent Deterioration</ASGS_PreventDeterioration>
+  <ASGS_Priority>Priority</ASGS_Priority>
+  <ASGS_StackSizeInfo>Leave the box empty to not change original stack sizes.</ASGS_StackSizeInfo>
+  <ASGS_Text_GraphicsHide>Hide contained visuals</ASGS_Text_GraphicsHide>
+  <ASGS_Text_GraphicsHideTip>Hide ASF contained item graphics for this storage. Stored items and labels are not changed.</ASGS_Text_GraphicsHideTip>
+  <ASGS_Text_GraphicsOriginalTip>Use the storage mod's original ASF contained-item rendering.</ASGS_Text_GraphicsOriginalTip>
+  <ASGS_Text_HiddenCategory>None (Hidden)</ASGS_Text_HiddenCategory>
+  <ASGS_Text_UnknownCategory>Error</ASGS_Text_UnknownCategory>
+  <ASGS_UI_Adaptive>Adaptive</ASGS_UI_Adaptive>
+  <ASGS_UI_BeautyTip>Makes stored things on this building ignored by room beauty calculations.</ASGS_UI_BeautyTip>
+  <ASGS_UI_Behavior>Behavior</ASGS_UI_Behavior>
+  <ASGS_UI_BuildingDefaults>Storage defaults</ASGS_UI_BuildingDefaults>
+  <ASGS_UI_CapacityPerCell>ASF uses per-cell capacities. This value changes the fallback, not explicit cell limits.</ASGS_UI_CapacityPerCell>
+  <ASGS_UI_CapacityQuality>ASF uses quality-based capacities. This value changes the fallback, not explicit quality limits.</ASGS_UI_CapacityQuality>
+  <ASGS_UI_ContainedGraphics>Contained graphics</ASGS_UI_ContainedGraphics>
+  <ASGS_UI_DeteriorationTip>Prevents stored things on top of this building from deteriorating.</ASGS_UI_DeteriorationTip>
+  <ASGS_UI_DoubleOriginals>x2 originals…</ASGS_UI_DoubleOriginals>
+  <ASGS_UI_GraphicsTip>Controls Adaptive Storage Framework's contained-item graphics. This does not change stored items or capacity.</ASGS_UI_GraphicsTip>
+  <ASGS_UI_HopperTip>Marks this building as a hopper for systems that look for hopper storage.</ASGS_UI_HopperTip>
+  <ASGS_UI_Overview>Overview</ASGS_UI_Overview>
+  <ASGS_UI_PaintableTip>Allows the building to use RimWorld's paintable building behavior.</ASGS_UI_PaintableTip>
+  <ASGS_UI_ResetEditorHint>Preview the initial default values captured before ASGS first changed them. Accept commits this preview; Cancel discards it. Reset all instead restores only values ASGS still owns, preserving later changes from other mods.</ASGS_UI_ResetEditorHint>
+  <ASGS_UI_Sections>SETTINGS</ASGS_UI_Sections>
+  <ASGS_UI_Storage>Storage</ASGS_UI_Storage>
+</LanguageData>

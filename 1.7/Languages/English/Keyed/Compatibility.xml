@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_CategoryUnavailable>Category editing is unavailable for this game build.</ASGS_CategoryUnavailable>
+  <ASGS_ConfigureDisabledTooltip>Configuration is only available when a game is loaded.</ASGS_ConfigureDisabledTooltip>
+  <ASGS_FilterUnavailable>Filter editing is unavailable for this game build.</ASGS_FilterUnavailable>
+  <ASGS_Text_CompatibilitySuspended>ASGS compatibility could not be validated. Automatic overrides are suspended. See the log for details.</ASGS_Text_CompatibilitySuspended>
+</LanguageData>

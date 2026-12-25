@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_Text_Add>Add</ASGS_Text_Add>
+  <ASGS_Text_AddASGS>Add to ASGS</ASGS_Text_AddASGS>
+  <ASGS_Text_AddStorage>Add storage buildings</ASGS_Text_AddStorage>
+  <ASGS_Text_AddStorageDetail>Choose non-Adaptive storage to include in ASGS.</ASGS_Text_AddStorageDetail>
+  <ASGS_Text_BackSettings>Back to settings</ASGS_Text_BackSettings>
+  <ASGS_Text_BuildingCount>{0} buildings</ASGS_Text_BuildingCount>
+  <ASGS_Text_BuildingCountOne>{0} building</ASGS_Text_BuildingCountOne>
+  <ASGS_Text_ClearSearch>Clear search</ASGS_Text_ClearSearch>
+  <ASGS_Text_Included>Included</ASGS_Text_Included>
+  <ASGS_Text_IncludedASGS>Included in ASGS</ASGS_Text_IncludedASGS>
+  <ASGS_Text_NoMatching>No matching storage buildings</ASGS_Text_NoMatching>
+  <ASGS_Text_NotIncludedASGS>Not included in ASGS</ASGS_Text_NotIncludedASGS>
+  <ASGS_Text_OriginalStacks>Original stacks per cell</ASGS_Text_OriginalStacks>
+  <ASGS_Text_Preview>BUILDING PREVIEW</ASGS_Text_Preview>
+  <ASGS_Text_RemoveASGS>Remove from ASGS</ASGS_Text_RemoveASGS>
+  <ASGS_Text_SearchAgain>Try another building or mod name.</ASGS_Text_SearchAgain>
+  <ASGS_Text_SearchPlaceholder>Search buildings or mods…</ASGS_Text_SearchPlaceholder>
+  <ASGS_Text_SearchTip>Search name, definition or mod</ASGS_Text_SearchTip>
+</LanguageData>

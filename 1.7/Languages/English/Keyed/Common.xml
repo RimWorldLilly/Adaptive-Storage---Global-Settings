@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_ModLog>ASGS</ASGS_ModLog>
+  <ASGS_ModName>Adaptive Storage - Global Settings</ASGS_ModName>
+  <ASGS_Options>Options</ASGS_Options>
+  <ASGS_OriginalValue>Original value</ASGS_OriginalValue>
+  <ASGS_Text_ModSubtitle>Adaptive Storage Global Settings</ASGS_Text_ModSubtitle>
+  <ASGS_Text_NoCategory>None</ASGS_Text_NoCategory>
+  <ASGS_Text_NoChange>Don't Change</ASGS_Text_NoChange>
+  <ASGS_Text_Original>Original</ASGS_Text_Original>
+  <ASGS_Text_OriginalChoice>{0} (Original)</ASGS_Text_OriginalChoice>
+  <ASGS_UI_Disabled>Disabled</ASGS_UI_Disabled>
+  <ASGS_UI_Enabled>Enabled</ASGS_UI_Enabled>
+  <ASGS_UI_Original>Original: {0}</ASGS_UI_Original>
+  <ASGS_Undefined>Undefined</ASGS_Undefined>
+</LanguageData>

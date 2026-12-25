@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_ApplyFilter>Apply item filter</ASGS_ApplyFilter>
+  <ASGS_CopyTooltip>Copy filter settings</ASGS_CopyTooltip>
+  <ASGS_Filter>Filter</ASGS_Filter>
+  <ASGS_FilterCopied>Filter settings copied.</ASGS_FilterCopied>
+  <ASGS_FilterPasted>Filter settings pasted.</ASGS_FilterPasted>
+  <ASGS_PasteTooltip>Paste filter settings</ASGS_PasteTooltip>
+  <ASGS_UI_ApplyFilterHint>The edited filter is applied only when this option is selected. An empty selection clears the allowed items.</ASGS_UI_ApplyFilterHint>
+  <ASGS_UI_FilterTooSmall>More space is needed to display the item filter. Increase the window space or reduce the UI scale.</ASGS_UI_FilterTooSmall>
+</LanguageData>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ASGS_CatalogAll>All buildings</ASGS_CatalogAll>
+  <ASGS_CatalogAllMods>All mods</ASGS_CatalogAllMods>
+  <ASGS_CatalogClear>Clear search</ASGS_CatalogClear>
+  <ASGS_CatalogCount>{0} buildings · {1} modified</ASGS_CatalogCount>
+  <ASGS_CatalogOptions>Mod settings</ASGS_CatalogOptions>
+  <ASGS_CatalogResetTip>Clears saved ASGS building overrides and restores loaded building definitions to their original values. Available from the main menu.</ASGS_CatalogResetTip>
+  <ASGS_CatalogSearch>Search buildings or mods…</ASGS_CatalogSearch>
+  <ASGS_CatalogTitle>Storage settings</ASGS_CatalogTitle>
+  <ASGS_FilterAll>All</ASGS_FilterAll>
+  <ASGS_FilterBy>Filter by</ASGS_FilterBy>
+  <ASGS_InfoMessage>Changes to existing buildings may require a save and reload to apply.</ASGS_InfoMessage>
+  <ASGS_ModifiedFilter>Modified</ASGS_ModifiedFilter>
+  <ASGS_NoBuildingsFound>No compatible storage buildings were found from any loaded mods.</ASGS_NoBuildingsFound>
+  <ASGS_NoBuildingsMatchFilter>No storage buildings match the current filter.</ASGS_NoBuildingsMatchFilter>
+  <ASGS_ResetAll>Reset All</ASGS_ResetAll>
+  <ASGS_ResetAllConfirm>Are you sure you want to reset all settings to their original values? This cannot be undone.</ASGS_ResetAllConfirm>
+</LanguageData>
