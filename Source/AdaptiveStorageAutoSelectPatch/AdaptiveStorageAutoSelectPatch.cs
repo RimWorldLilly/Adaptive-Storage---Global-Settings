@@ -14,7 +14,7 @@ namespace Lilly.AdaptiveStorageAutoSelect
         [ModuleInitializer]
         internal static void Initialize()
         {
-            PatchBootstrap.Install();
+            PatchBootstrap.Initialize();
         }
     }
 
@@ -28,16 +28,49 @@ namespace Lilly.AdaptiveStorageAutoSelect
         private const string LifecycleType = "AdaptiveStorageGlobalSettings.FrameworkLifecycle";
 
         private static bool installed;
+        private static bool watchingAssemblyLoads;
 
-        internal static void Install()
+        internal static void Initialize()
         {
-            if (installed)
+            if (TryInstall())
             {
                 return;
             }
 
-            installed = true;
+            if (!watchingAssemblyLoads)
+            {
+                watchingAssemblyLoads = true;
+                AppDomain.CurrentDomain.AssemblyLoad += OnAssemblyLoad;
+            }
+        }
 
+        private static void OnAssemblyLoad(object sender, AssemblyLoadEventArgs args)
+        {
+            if (TryInstall())
+            {
+                AppDomain.CurrentDomain.AssemblyLoad -= OnAssemblyLoad;
+                watchingAssemblyLoads = false;
+            }
+        }
+
+        private static bool TryInstall()
+        {
+            if (installed)
+            {
+                return true;
+            }
+
+            bool hasAsgsTypes = AppDomain.CurrentDomain.GetAssemblies().Any(assembly =>
+                assembly.GetType(DialogType, false) != null
+                && assembly.GetType(FilterDrawerType, false) != null
+                && assembly.GetType(SettingsType, false) != null);
+
+            if (!hasAsgsTypes)
+            {
+                return false;
+            }
+
+            installed = true;
             try
             {
                 Harmony harmony = new Harmony(HarmonyId);
@@ -75,6 +108,8 @@ namespace Lilly.AdaptiveStorageAutoSelect
             {
                 Log.Error("[Adaptive Storage Auto Select] Failed to install Harmony patches: " + exception);
             }
+
+            return true;
         }
 
         private static void Patch(
