@@ -1,5 +1,0 @@
-2026-12-25
-- Added a per-storage "Auto-select all" checkbox above the Storage defaults item filter.
-- Automatically selects newly introduced storable ThingDefs after ASGS applies saved filters and after definition reloads.
-- Preserves existing manual exclusions and updates the saved snapshot only after a successful filter commit.
-- Added a separate Harmony assembly; the original ASGS assembly remains untouched.
