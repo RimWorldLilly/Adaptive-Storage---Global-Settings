@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Adaptive Storage - Global Settings</name>
   <author>NuanKi</author>
@@ -7,7 +7,10 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>NuanKi.AdaptiveStorageGlobalSettings</packageId>
-  <description>Allows you to customize the capacity of storage buildings from mods using the Adaptive Storage Framework.</description>
+  <description>Allows you to customize the capacity of storage buildings from mods using the Adaptive Storage Framework. Original mod by NuanKi. Patch implementation by RimWorldLilly adds a per-storage Auto-select all option that automatically selects newly added storable item definitions while preserving existing manual exclusions. The patch assembly targets RimWorld 1.7; the original mod remains available for its listed versions. The original upstream repository does not specify a license.
+
+More details: https://github.com/RimWorldLilly/Adaptive-Storage---Global-Settings#readme
+Source code: https://github.com/RimWorldLilly/Adaptive-Storage---Global-Settings/tree/main/Source</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>

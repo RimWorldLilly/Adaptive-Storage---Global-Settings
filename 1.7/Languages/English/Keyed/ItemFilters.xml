@@ -8,4 +8,5 @@
   <ASGS_PasteTooltip>Paste filter settings</ASGS_PasteTooltip>
   <ASGS_UI_ApplyFilterHint>The edited filter is applied only when this option is selected. An empty selection clears the allowed items.</ASGS_UI_ApplyFilterHint>
   <ASGS_UI_FilterTooSmall>More space is needed to display the item filter. Increase the window space or reduce the UI scale.</ASGS_UI_FilterTooSmall>
+  <ASGS_AutoSelectAll>Auto-select all</ASGS_AutoSelectAll>
 </LanguageData>
